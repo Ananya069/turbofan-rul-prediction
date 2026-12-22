@@ -1,0 +1,12 @@
+ipykernel==7.4.0
+joblib==1.6.0
+jupytext==1.19.8
+matplotlib==3.11.2
+nbconvert==7.18.0
+numpy==2.5.3
+optuna==5.1.0
+pandas==3.0.5
+scikit-learn==1.9.1
+seaborn==0.13.2
+tabulate==0.10.0
+xgboost==3.5.0
